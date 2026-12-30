@@ -17,4 +17,4 @@ An Agentic AI-powered assistant designed to help urban commuters overcome traffi
 - **Supporting:** Python/Node.js, REST APIs, GTFS/GTFS-RT feeds, Relational/Vector DB, React (or HTML/CSS/JS)
 
 ## Project Files
-- Presentation (`.pptx`) uploaded in this repository.
+- Presentation (`Intelligent Traffic and Public Transport Assistance Agent.pptx`) uploaded in this repository.
